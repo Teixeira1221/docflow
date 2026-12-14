@@ -1,0 +1,22 @@
+[project]
+name = "docflow"
+version = "1.0.0"
+description = "Turn an Excel sheet into branded PDF quotes and pro-forma invoices, email them to each client and get a monthly summary."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Gabriel Teixeira" }]
+dependencies = ["openpyxl>=3.1", "reportlab>=4.0"]
+
+[project.scripts]
+docflow = "docflow.cli:main"
+
+[tool.ruff]
+line-length = 130
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
